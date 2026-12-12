@@ -1,5 +1,7 @@
 # 达标循环：跑完不算完，达标才算完
 
+[![tests](https://github.com/McKayDai-MKD/goal-loop-budget/actions/workflows/tests.yml/badge.svg)](https://github.com/McKayDai-MKD/goal-loop-budget/actions/workflows/tests.yml) [![Python](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](https://github.com/McKayDai-MKD/goal-loop-budget/blob/main/pyproject.toml) [![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](https://github.com/McKayDai-MKD/goal-loop-budget) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/McKayDai-MKD/goal-loop-budget/blob/main/LICENSE)
+
 一个**骨架**，不是产品。约 200 行，零第三方依赖。
 
 它要解决的是：流程跑完了，但结果不对，怎么办。
