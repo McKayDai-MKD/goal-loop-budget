@@ -84,7 +84,18 @@ python -m unittest discover -s tests -v    # 10 个测试
 ## 相关
 
 - 配套文章：控制权演进系列 · 第 3 页《循环与达标》
-- 同系列仓库：[fsm-replay-limits](https://github.com/McKayDai-MKD/fsm-replay-limits) — 状态机存档的四类断裂
+
+这一组仓库在回答同一件事：**智能体把多少决定权交出去，责任怎么跟上。** 每个仓库只管其中一段，可以单独使用。
+
+| 仓库 | 管哪一段 |
+|---|---|
+| [`agent-pitfalls`](https://github.com/McKayDai-MKD/agent-pitfalls) | 一定会撞上的故障集：结构化输出、截断、容量预估、并发诊断、状态恢复 |
+| [`agent-permission-guard`](https://github.com/McKayDai-MKD/agent-permission-guard) | 流程边界：模型想出来的流程能不能执行（许可校验） |
+| [`goal-loop-budget`](https://github.com/McKayDai-MKD/goal-loop-budget)（本仓库） | 什么时候停下来问人：达标循环与预算 |
+| [`fsm-replay-limits`](https://github.com/McKayDai-MKD/fsm-replay-limits) | 存档能撑住多少次改动：状态机存档与回放 |
+| [`rag-cited`](https://github.com/McKayDai-MKD/rag-cited) | 答案的责任：说得对不对、出处在哪、不知道就说不知道 |
+| [`copilot-mcp`](https://github.com/McKayDai-MKD/copilot-mcp) | 数据边界：一次工具调用能看到什么 |
+
 
 ## 许可
 
